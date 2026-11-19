@@ -1,0 +1,33 @@
+git:
+  # Status panel -> `a` cycles through these (compact one-line views instead of the multi-line default)
+  allBranchesLogCmds:
+    # git-graph: GitKraken-like lanes, one column per branch, rounded lines.
+    # Wrapper fits each line to the panel width (truncates subject, right-aligns author/date).
+    - {{ .chezmoi.homeDir }}/.config/lazygit/git-graph-view.sh
+    # one line per commit: hash, branches/tags, message, author, relative date
+    - git log --graph --all --color=always --date=relative --pretty=format:'%C(yellow)%h%C(reset)%C(auto)%d%C(reset) %s %C(dim)(%an, %ar)%C(reset)'
+    # overview: only commits that are a branch/tag tip -> shows branch structure at a glance
+    - git log --graph --all --color=always --simplify-by-decoration --date=relative --pretty=format:'%C(auto)%d%C(reset) %C(dim)%h %ar, %an%C(reset)'
+  diffRenderers:
+    - colorArg: always
+      command: delta --dark --paging=never --side-by-side --line-numbers
+keybinding:
+  universal:
+    # arrow keys cycle tabs within a panel (instead of [ and ])
+    prevTab: <left>
+    nextTab: <right>
+    # unbind arrows from panel switching; <tab>/<backtab> (and h/l) still cycle panels
+    prevBlock: <disabled>
+    nextBlock: <disabled>
+
+customCommands:
+  # <c-g>: open serie (GitKraken-style commit graph) for the current repo
+  - key: <c-g>
+    context: global
+    description: Open commit graph (serie)
+    command: serie
+    output: terminal
+
+gui:
+  # show the all-branches log (git-graph) in the Status panel instead of the dashboard
+  statusPanelView: allBranchesLog

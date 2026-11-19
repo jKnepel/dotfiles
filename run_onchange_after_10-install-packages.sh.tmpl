@@ -1,0 +1,19 @@
+#!/bin/bash
+# Re-runs whenever the package lists change.
+# native.txt: {{ include "packages/native.txt" | sha256sum }}
+# aur.txt:    {{ include "packages/aur.txt" | sha256sum }}
+set -euo pipefail
+src={{ .chezmoi.sourceDir | quote }}
+
+mapfile -t missing < <(comm -23 \
+    <(cat "$src/packages/native.txt" "$src/packages/aur.txt" | sort -u) \
+    <(pacman -Qq | sort))
+
+[ ${#missing[@]} -eq 0 ] && exit 0
+
+echo "Packages from the dotfiles list not installed here (${#missing[@]}):"
+printf '  %s\n' "${missing[@]}"
+read -rp "Install them now with paru? [y/N] " ans </dev/tty || ans=n
+[[ $ans == [yY]* ]] || { echo "Skipped package install."; exit 0; }
+command -v paru >/dev/null || { echo "paru not found; install it first." >&2; exit 1; }
+paru -S --needed "${missing[@]}"

@@ -1,0 +1,7 @@
+elephant
+elephant-calc
+elephant-desktopapplications
+elephant-files
+elephant-providerlist
+elephant-symbols
+elephant-websearch

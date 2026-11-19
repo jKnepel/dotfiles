@@ -1,0 +1,5 @@
+# Neovim config lives in its own repo
+[".config/nvim"]
+    type = "git-repo"
+    url = "https://github.com/jKnepel/nvim.git"
+    refreshPeriod = "168h"
