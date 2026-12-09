@@ -86,10 +86,7 @@ hl.window_rule({
     size = { "monitor_w*0.70", "monitor_h*0.70" },
 })
 hl.window_rule({
-    match = {
-        class = "^(org\\.kde\\.dolphin)$",
-        title = "negative:^(Moving.*|Create New.*|Extract.*|Compress.*|Copying.*|Progress.*|Configure.*|Properties.*|Choose\\sApplication.*)$",
-    },
+    match = { class = "^(hyprfm)$" },
     float = false,
     size = { "max(monitor_w, monitor_h)*0.50", "min(monitor_w, monitor_h)*0.55" },
     move = {

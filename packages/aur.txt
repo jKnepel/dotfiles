@@ -5,3 +5,4 @@ elephant-files
 elephant-providerlist
 elephant-symbols
 elephant-websearch
+hyprfm-git

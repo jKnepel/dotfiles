@@ -41,6 +41,7 @@ cachyos-zsh-config
 cantarell-fonts
 chezmoi
 chwd
+cifs-utils
 claude-code
 cmake
 cpupower
@@ -53,7 +54,6 @@ dnsmasq
 docker
 docker-buildx
 docker-compose
-dolphin
 dosfstools
 duf
 e2fsprogs

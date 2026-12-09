@@ -15,13 +15,14 @@ x-scheme-handler/nntp=userapp-Thunderbird-OP7IX3.desktop;
 x-scheme-handler/snews=userapp-Thunderbird-OP7IX3.desktop;
 x-scheme-handler/webcal=userapp-Thunderbird-1T0DX3.desktop;
 x-scheme-handler/webcals=userapp-Thunderbird-1T0DX3.desktop;
+x-scheme-handler/web+msteams=teams-for-linux.desktop;
 
 [Default Applications]
 application/rss+xml=userapp-Thunderbird-3TNGX3.desktop
 application/x-extension-ics=userapp-Thunderbird-1T0DX3.desktop
 application/x-extension-rss=userapp-Thunderbird-3TNGX3.desktop
 image/jpeg=com.interversehq.qView.desktop;
-inode/directory=org.kde.dolphin.desktop;
+inode/directory=hyprfm.desktop;
 message/rfc822=userapp-Thunderbird-1ZHLX3.desktop
 text/calendar=userapp-Thunderbird-1T0DX3.desktop
 text/plain=org.gnome.TextEditor.desktop;
@@ -38,3 +39,4 @@ x-scheme-handler/nntp=userapp-Thunderbird-OP7IX3.desktop
 x-scheme-handler/snews=userapp-Thunderbird-OP7IX3.desktop
 x-scheme-handler/webcal=userapp-Thunderbird-1T0DX3.desktop
 x-scheme-handler/webcals=userapp-Thunderbird-1T0DX3.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop

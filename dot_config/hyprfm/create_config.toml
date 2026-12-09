@@ -1,0 +1,14 @@
+# Seed config for HyprFM. chezmoi only writes this if ~/.config/hyprfm/config.toml
+# does not exist yet (create_ prefix), because HyprFM rewrites the file whenever
+# settings change in the app. Full reference: ~/.config/hyprfm/config.toml.sample
+[general]
+theme = "noctalia"
+light_theme = "catppuccin-latte"
+dark_theme = "catppuccin-mocha"
+default_view = "detailed"   # grid | detailed | miller
+show_hidden = false
+builtin_terminal = false    # false = open $TERMINAL (F4 toggles the panel if true)
+sort_by = "name"
+
+[bookmarks]
+paths = ["/mnt/data/Git", "/mnt/nas/julian", "/mnt/nas/shared", "/mnt/nas/temporary"]

@@ -115,6 +115,10 @@ wallpaper_scheme = "m3-tonal-spot"
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "qt", "alacritty" ]
 
+    [theme.templates.user.hyprfm]
+    input_path = "$XDG_CONFIG_HOME/noctalia/templates/hyprfm.toml"
+    output_path = "$XDG_CONFIG_HOME/hyprfm/themes/noctalia.toml"
+
 [widget.clock]
 color = "secondary"
 format = "{:%H:%M %A %m/%d/%y}"
