@@ -41,6 +41,7 @@ hl.config({
             size = 5,
             passes = 4,
             special = true,
+            popups = true,
         },
     },
 })

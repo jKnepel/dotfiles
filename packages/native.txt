@@ -66,6 +66,7 @@ fastfetch
 ffmpegthumbnailer
 filezilla
 firefox
+fooyin
 fsarchiver
 git
 git-credential-manager

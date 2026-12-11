@@ -1,6 +1,10 @@
 # Seed config for HyprFM. chezmoi only writes this if ~/.config/hyprfm/config.toml
 # does not exist yet (create_ prefix), because HyprFM rewrites the file whenever
 # settings change in the app. Full reference: ~/.config/hyprfm/config.toml.sample
+[appearance]
+# Off: Hyprland's windowrules.lua sets the opacity of the whole window instead.
+transparency_enabled = false
+
 [general]
 theme = "noctalia"
 light_theme = "catppuccin-latte"
